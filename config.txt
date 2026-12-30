@@ -1,0 +1,1 @@
+Apague esta linha e cole aqui o bloco firebaseConfig copiado do Firebase.
